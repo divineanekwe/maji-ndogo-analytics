@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Notebook files
+.ipynb_checkpoints
+
+# Test artifacts
+.pytest_cache/
+.coverage
+
+# Temporary data files (from your tests)
+sampled_weather_df.csv
+sampled_field_df.csv
